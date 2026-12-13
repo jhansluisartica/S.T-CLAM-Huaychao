@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06152f">
+  <title>Reservar | S.T CLAM HUAYCHAO</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="S.T CLAM HUAYCHAO, inicio">
+      <img class="brand-logo" src="assets/logo-clam.png" alt="Logotipo S.T CLAM HUAYCHAO">
+      <span class="brand-copy"><strong>S.T CLAM HUAYCHAO</strong><small>SERVICIO DE TRANSPORTE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" >Inicio</a>
+      <a href="nosotros.html" >Nosotros</a>
+      <a href="servicios.html" >Servicios</a>
+      <a href="rutas.html" >Rutas</a>
+      <a href="reservar.html" class='active' >Reservar</a>
+      <a href="contacto.html" >Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero hero-booking">
+  <div class="hero-shade"></div><div class="hero-content">
+    <span class="eyebrow">RESERVA TU VIAJE</span><h1>VIAJA CON<br><em>CLAM</em></h1>
+    <p>Completa tus datos para solicitar tu transporte.</p>
+  </div>
+</section>
+<section class="section booking-section">
+  <span class="eyebrow dark">SOLICITUD DE TRANSPORTE</span><h2>Solicitar transporte</h2>
+  <form id="bookingForm" class="booking-form">
+    <label>Nombre completo<input name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
+    <label>Teléfono de contacto<input name="telefono" required inputmode="tel" placeholder="Tu número de teléfono"></label>
+    <label>Tipo de servicio<select name="servicio" required><option value="">Selecciona un servicio</option><option>Ruta establecida Pucara – Huaychao – Huayllay</option><option>Viaje privado</option></select></label>
+    <label>Fecha solicitada<input type="date" name="fecha" required></label>
+    <label>Origen<input name="origen" placeholder="Lugar de salida"></label>
+    <label>Destino<input name="destino" placeholder="Lugar de destino"></label>
+    <label class="full">Mensaje adicional<textarea name="mensaje" rows="4" placeholder="Indica pasajeros u otros detalles"></textarea></label>
+    <button class="btn btn-yellow full" type="submit">PREPARAR SOLICITUD</button>
+    <p class="form-help full" id="formMessage">La solicitud se preparará para enviarse por WhatsApp cuando configures el número oficial en js/script.js.</p>
+  </form>
+</section>
+
+</main>
+<footer class="site-footer">
+  <p>© 2026 S.T CLAM HUAYCHAO. Todos los derechos reservados.</p>
+  <span>PUCARA · HUAYCHAO · HUAYLLAY</span>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

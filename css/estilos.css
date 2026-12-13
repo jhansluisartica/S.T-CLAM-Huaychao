@@ -1,0 +1,142 @@
+/* Tipografía decorativa solo para títulos (estilo de la referencia enviada) */
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+.hero h1,
+.section h2,
+.feature h3,
+.stop h3 {
+  font-family: 'Lobster', cursive;
+  font-weight: 400;
+  letter-spacing: .4px;
+}
+
+/* S.T CLAM HUAYCHAO — estilos unificados */
+:root{--navy:#06152f;--navy2:#0b2854;--yellow:#f5c400;--white:#fff;--ink:#17243a;--muted:#667085;--light:#f4f6fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+.site-header{height:86px;background:var(--navy);color:#fff;position:relative;z-index:20}
+.header-inner{width:min(1400px,92%);height:100%;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;flex-shrink:0}
+.brand-logo{width:68px;height:68px;object-fit:contain;display:block;flex-shrink:0}
+.brand-copy{display:flex;flex-direction:column;gap:5px}
+.brand-copy strong{font-size:20px;letter-spacing:.8px;font-weight:800;text-transform:uppercase}
+.brand-copy small{font-size:12px;letter-spacing:3px;color:var(--yellow)}
+.main-nav{display:flex;align-items:center;gap:26px}
+.main-nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:700;padding:10px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.main-nav a:hover,.main-nav a.active{color:var(--yellow);border-color:var(--yellow)}
+.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:30px;cursor:pointer}
+.hero{min-height:570px;position:relative;display:flex;align-items:center;background-image:url("../assets/portada-clam.jpg");background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;isolation:isolate}
+.hero-home{min-height:calc(100vh - 86px);background-position:center}
+.hero-about{background-position:center 42%}
+.hero-services{background-position:center 52%}
+.hero-routes{background-position:center 44%}
+.hero-booking{background-position:center 60%}
+.hero-contact{background-position:center 50%}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,13,34,.86),rgba(2,13,34,.48) 55%,rgba(2,13,34,.16));z-index:-1}
+.hero-content{width:min(1400px,88%);margin:0 auto;padding:78px 0;position:relative}
+.eyebrow{display:inline-block;color:var(--yellow);font-weight:800;letter-spacing:2px;font-size:14px;margin-bottom:16px}
+.eyebrow.dark{color:#a17f00}
+.hero h1{font-family:'Lobster',cursive;font-size:clamp(40px,5.5vw,78px);line-height:1.04;margin:0 0 24px;font-weight:900;letter-spacing:-1.8px;max-width:920px;text-shadow:0 4px 18px #0008}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero-content>p{font-size:clamp(17px,1.5vw,22px);line-height:1.7;max-width:680px;margin:0 0 32px;text-shadow:0 2px 9px #0009}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:10px;text-decoration:none;font-weight:900;letter-spacing:.3px;border:2px solid transparent;cursor:pointer;font-size:14px}
+.btn-yellow{background:var(--yellow);color:var(--navy)}
+.btn-yellow:hover{background:#ffda35;transform:translateY(-1px)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
+.section{padding:76px 5%;text-align:center}
+.section h2{font-size:clamp(28px,3vw,40px);color:var(--navy);margin:8px 0 22px}
+.section>p,.lead{max-width:850px;margin:0 auto 28px;font-size:18px;line-height:1.8;color:#4b5565}
+.intro{background:#fff}
+.feature-grid{width:min(1150px,100%);margin:38px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left}
+.feature{padding:30px;border:1px solid #e4e9f1;border-radius:16px;background:#fff;box-shadow:0 10px 30px #06152f0b}
+.feature>span{color:#c39b00;font-weight:900;letter-spacing:2px}
+.feature h3{color:var(--navy);font-size:21px;margin:16px 0 10px}
+.feature p{color:#596579;line-height:1.7;margin:0}
+.route-line{max-width:1050px;margin:45px auto;display:flex;align-items:center;justify-content:center;gap:16px}
+.route-line>i{height:3px;flex:1;background:var(--yellow);max-width:150px}
+.stop{min-width:170px;padding:24px 16px;border:1px solid #e2e8f0;border-radius:14px;background:#fff;box-shadow:0 8px 25px #06152f0c}
+.stop span{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--yellow);font-weight:900}
+.stop h3{color:var(--navy);margin:12px 0 5px}
+.stop p{margin:0;color:var(--muted);font-size:14px}
+.note{font-size:15px!important;color:var(--muted)!important}
+.booking-section{background:var(--light)}
+.booking-form{width:min(850px,100%);margin:35px auto 0;padding:30px;background:#fff;border-radius:18px;box-shadow:0 12px 40px #06152f12;display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+.booking-form label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700;color:var(--navy)}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;padding:13px 14px;border:1px solid #ccd4e0;border-radius:8px;font:inherit;color:var(--ink);background:#fff}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{outline:2px solid #f5c40088;border-color:#c49e00}
+.booking-form .full{grid-column:1/-1}
+.form-help{font-size:13px;color:var(--muted);line-height:1.5;margin:0}
+.site-footer{background:#030d20;color:#fff;padding:26px 5%;display:flex;justify-content:space-between;gap:15px;align-items:center;font-size:14px}
+.site-footer p{margin:0}
+.site-footer span{color:var(--yellow);letter-spacing:1px;font-size:11px}
+@media(max-width:900px){.header-inner{width:94%}.main-nav{gap:15px}.main-nav a{font-size:13px}.brand-copy strong{font-size:16px}.brand-copy small{font-size:10px;letter-spacing:2px}.brand-logo{width:58px;height:58px}}
+@media(max-width:720px){.site-header{height:76px}.header-inner{position:relative}.brand-logo{width:52px;height:52px}.brand-copy strong{font-size:14px}.brand-copy small{font-size:9px;letter-spacing:1.5px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:76px;left:-3.2%;right:-3.2%;background:var(--navy);padding:16px 5% 22px;flex-direction:column;align-items:stretch;gap:4px;box-shadow:0 12px 20px #0003}.main-nav.open{display:flex}.main-nav a{padding:12px 0;font-size:15px}.hero,.hero-home{min-height:560px}.hero-content{width:88%;padding:60px 0}.hero-shade{background:linear-gradient(90deg,rgba(2,13,34,.88),rgba(2,13,34,.55))}.section{padding:55px 6%}.feature-grid{grid-template-columns:1fr}.route-line{flex-direction:column}.route-line>i{width:3px;height:28px;flex:none}.booking-form{grid-template-columns:1fr;padding:22px}.booking-form .full{grid-column:auto}.site-footer{flex-direction:column;text-align:center}.site-footer span{line-height:1.6}}
+
+/* Identidad visual y contacto oficial CLAM */
+.footer-phone{color:var(--yellow);font-weight:800;text-decoration:none;white-space:nowrap}
+.footer-phone:hover{text-decoration:underline}
+@media(max-width:720px){.brand-logo{width:52px;height:52px}.footer-phone{white-space:normal}}
+
+/* Fondo profesional para las secciones interiores */
+body {
+  background: #f3f6fb;
+}
+main, .section, .page-section {
+  background: linear-gradient(135deg, #f8faff 0%, #eaf0f8 55%, #f5f7fb 100%);
+}
+.section {
+  padding-top: 76px;
+  padding-bottom: 76px;
+}
+.section h2 {
+  color: #071936;
+  text-shadow: 0 2px 10px rgba(7,25,54,.08);
+}
+.section p, .section .lead {
+  color: #46546b;
+}
+.card, .feature, .stop, .contact-card {
+  box-shadow: 0 12px 32px rgba(7,25,54,.09);
+}
+
+/* Portadas completas sin recortar la imagen */
+.hero {
+  background-size: contain !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  background-color: #06152f !important;
+  min-height: min(58vw, 820px);
+}
+@media (max-width: 720px) {
+  .hero {
+    min-height: 62vw;
+    background-size: contain !important;
+  }
+}
+
+/* GitHub Pages: mostrar la portada completa sin recortar */
+.hero {
+  background-size: contain;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-color: #06152f;
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+}
+.hero-home {
+  min-height: 0;
+  height: auto;
+}
+@media (max-width: 720px) {
+  .hero {
+    aspect-ratio: 16 / 9;
+  }
+  .hero-content {
+    padding: 38px 0;
+  }
+  .hero h1 {
+    font-size: clamp(30px, 7vw, 48px);
+  }
+}
